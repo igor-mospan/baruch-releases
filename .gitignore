@@ -1,0 +1,46 @@
+# Binary release assets belong in GitHub Releases, never in Git history
+*.dmg
+*.pkg
+*.app/
+*.exe
+*.msi
+*.AppImage
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.blockmap
+SHA256SUMS
+
+# Private data, databases, exports, backups, and templates: never commit
+*.sqlite
+*.sqlite-*
+*.sqlite.gz
+*.db
+*.db-*
+*.bak
+*.backup
+*.gz
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.vcf
+*.log
+
+# Credentials and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.credentials.json
+id_rsa*
+id_ed25519*
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
