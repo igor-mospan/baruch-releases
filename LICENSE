@@ -1,8 +1,8 @@
-Baruch Studio — End-User License Agreement and Legal Disclaimer
+BaruchStudio — End-User License Agreement and Legal Disclaimer
 Copyright (c) 2026 Igor Mospan. All rights reserved.
 
 IMPORTANT — READ CAREFULLY: By downloading, installing, launching, or using
-Baruch Studio (the "Software"), you agree to be bound by the terms of this
+BaruchStudio (the "Software"), you agree to be bound by the terms of this
 Agreement. If you do not agree to these terms, do not install or use the
 Software.
 
@@ -31,23 +31,23 @@ NOT:
 3. OWNERSHIP AND BRANDING
 The Software is licensed, not sold. The copyright holder retains all right,
 title, and interest in and to the Software, including all copyrights, trade
-names, product names ("Baruch Studio"), logos, icons, and visual assets. This
-Agreement grants no right to use the "Baruch Studio" name or branding outside
+names, product names ("BaruchStudio" and "Baruch Studio"), logos, icons, and visual assets. This
+Agreement grants no right to use the "BaruchStudio" or "Baruch Studio" name or branding outside
 ordinary unmodified use of the Software.
 
 4. INDEPENDENT UNOFFICIAL STATUS AND LOCAL TEMPLATES (NON-AFFILIATION)
-Baruch Studio is an independent, unofficial software project developed and
+BaruchStudio is an independent, unofficial software project developed and
 provided by an individual author. It is NOT affiliated with, sponsored by,
 endorsed by, authorized by, or an official product or publication of any
 religious organization, branch office, corporation, or legal entity.
 
-Baruch Studio does NOT include, bundle, or distribute any proprietary or
+BaruchStudio does NOT include, bundle, or distribute any proprietary or
 third-party PDF form templates (such as S-1, S-21, S-88, S-10, or any other
 external forms). Users are solely responsible for lawfully obtaining,
 importing, and using any local PDF templates on their own devices.
 
 5. USER RESPONSIBILITY FOR DATA, REPORTS, BACKUPS, AND DATA PROTECTION (GDPR)
-Baruch Studio operates as a local-first desktop application that stores data on
+BaruchStudio operates as a local-first desktop application that stores data on
 the user's local storage. The author does not host, access, collect, or process
 your database, backups, templates, or exported records.
 
@@ -99,7 +99,7 @@ ARISING OUT OF OR RELATING TO THE SOFTWARE OR THIS AGREEMENT SHALL NOT EXCEED
 ZERO U.S. DOLLARS (USD $0.00) OR THE MINIMUM AMOUNT REQUIRED BY MANDATORY LAW.
 
 8. THIRD-PARTY OPEN-SOURCE SOFTWARE
-Official distributions of Baruch Studio bundle third-party open-source runtime
+Official distributions of BaruchStudio bundle third-party open-source runtime
 components (including Electron, Chromium, Node.js, PDF.js, pdf-lib, and related
 libraries). Those third-party components are licensed under their respective
 open-source licenses as documented in THIRD_PARTY_NOTICES.md and, in packaged
