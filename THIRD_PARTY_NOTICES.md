@@ -1,9 +1,9 @@
 # Third-Party Open-Source Software Notices
 
-Baruch Studio bundles open-source runtime components developed by third parties.
+BaruchStudio bundles open-source runtime components developed by third parties.
 Those components remain the property of their respective copyright holders and
 are distributed under their applicable open-source licenses set out below.
-Nothing in the Baruch Studio End-User License Agreement (`LICENSE`) restricts
+Nothing in the BaruchStudio End-User License Agreement (`LICENSE`) restricts
 rights granted under those third-party open-source licenses with respect to the
 corresponding third-party components.
 
