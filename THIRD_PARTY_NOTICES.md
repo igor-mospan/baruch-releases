@@ -15,7 +15,7 @@ in `LICENSES.chromium.html`.
 
 ## 1. Platform Runtime
 
-- **Electron** `45.5.0` — `MIT` (plus Chromium / Node.js component notices in `LICENSES.chromium.html`)
+- **Electron** `45.6.1` — `MIT` (plus Chromium / Node.js component notices in `LICENSES.chromium.html`)
   - Copyright (c) Electron contributors; Copyright (c) 2013-2020 GitHub Inc.
 
 ## 2. Production JavaScript Dependencies
