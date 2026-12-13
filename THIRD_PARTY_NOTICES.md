@@ -15,7 +15,7 @@ in `LICENSES.chromium.html`.
 
 ## 1. Platform Runtime
 
-- **Electron** `45.6.1` — `MIT` (plus Chromium / Node.js component notices in `LICENSES.chromium.html`)
+- **Electron** `45.7.0` — `MIT` (plus Chromium / Node.js component notices in `LICENSES.chromium.html`)
   - Copyright (c) Electron contributors; Copyright (c) 2013-2020 GitHub Inc.
 
 ## 2. Production JavaScript Dependencies
@@ -36,9 +36,9 @@ in `LICENSES.chromium.html`.
   - Copyright (c) 2015 Loopline Systems
 - **fs-extra** `10.1.0` — `MIT`
   - Copyright (c) 2011-2017 JP Richardson
-- **graceful-fs** `4.2.11` — `ISC`
-  - Copyright (c) 2011-2022 Isaac Z. Schlueter, Ben Noordhuis, and Contributors
-- **js-yaml** `4.3.2` — `MIT`
+- **graceful-fs** `4.2.12` — `BlueOak-1.0.0`
+  - Copyright (c) 2011-2026 Isaac Z. Schlueter, Ben Noordhuis, and Contributors
+- **js-yaml** `4.3.3` — `MIT`
   - Copyright (c) 2011-2015 Vitaly Puzrin
 - **jsonfile** `6.2.1` — `MIT`
   - Copyright (c) 2012-2015 JP Richardson
